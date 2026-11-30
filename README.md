@@ -80,16 +80,16 @@ Peran tersebut digunakan sebagai konteks awal untuk latihan pemodelan. Detail at
 
 Repository ini akan diperbarui mengikuti rangkaian pertemuan praktikum.
 
-| Pertemuan | Materi / Fokus                                              | Status |
-| --------- | ----------------------------------------------------------- | :----: |
-| **01**    | Pengenalan lingkungan praktikum & kakas pemodelan UML       |   ✅   |
-| **02**    | UNIFIED MODELING LANGUAGE (UML)                             |   ✅   |
-| **03**    | USE CASE DIAGRAM DAN USE CASE DESCRIPTION                   |   ✅   |
-| **04**    | USE CASE DIAGRAM LANJUTAN: GENERALIZATION DAN COLLABORATION |   ✅   |
-| **05**    | SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN         |   ✅   |
-| **06**    | ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS           |   ✅   |
-| **07**    | Assesment                                                   |   ✅   |
-| **...**   | Akan ditambahkan sesuai jobsheet                            |   ⏳   |
+| Pertemuan | Materi / Fokus                                                            | Status |
+| --------- | ------------------------------------------------------------------------- | :----: |
+| **01**    | Pengenalan lingkungan praktikum & kakas pemodelan UML                     |   ✅   |
+| **02**    | UNIFIED MODELING LANGUAGE (UML)                                           |   ✅   |
+| **03**    | USE CASE DIAGRAM DAN USE CASE DESCRIPTION                                 |   ✅   |
+| **04**    | USE CASE DIAGRAM LANJUTAN: GENERALIZATION DAN COLLABORATION               |   ✅   |
+| **05**    | SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN                       |   ✅   |
+| **06**    | ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS                         |   ✅   |
+| **08**    | SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS |   ✅   |
+| **...**   | Akan ditambahkan sesuai jobsheet                                          |   ⏳   |
 
 ### Status Legend
 
