@@ -89,7 +89,7 @@ Repository ini akan diperbarui mengikuti rangkaian pertemuan praktikum.
 | **05**    | SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN                       |   ✅   |
 | **06**    | ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS                         |   ✅   |
 | **08**    | SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS |   ✅   |
-| **...**   | Akan ditambahkan sesuai jobsheet                                          |   ⏳   |
+| **09**    | CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN         |   ✅   |
 
 ### Status Legend
 
