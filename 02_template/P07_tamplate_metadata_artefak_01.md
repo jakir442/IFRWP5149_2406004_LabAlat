@@ -1,5 +1,5 @@
 ID artefak : LAB-P06-UC
-Judul : Assesment
+Judul : Assesment UTS
 Pertemuan : 07
 Sumber kebutuhan : LAB-R01; LAB-R02; LAB-R03; LAB-R04; LAB-R05; LAB-R05
 Jenis/status : Use case diagram / LATIHAN NOTASI

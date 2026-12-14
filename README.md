@@ -88,8 +88,10 @@ Repository ini akan diperbarui mengikuti rangkaian pertemuan praktikum.
 | **04**    | USE CASE DIAGRAM LANJUTAN: GENERALIZATION DAN COLLABORATION               |   ✅   |
 | **05**    | SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN                       |   ✅   |
 | **06**    | ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS                         |   ✅   |
+| **07**    | UTS                                                                       |   ✅   |
 | **08**    | SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS |   ✅   |
 | **09**    | CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN         |   ✅   |
+| **10**    | COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK     |   ✅   |
 
 ### Status Legend
 

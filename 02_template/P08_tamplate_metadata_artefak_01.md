@@ -1,5 +1,5 @@
 ID artefak : LAB-P08-UC
-Judul : Assesment
+Judul : CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
 Pertemuan : 08
 Sumber kebutuhan : LAB-R01; LAB-R02; LAB-R03; LAB-R04; LAB-R05; LAB-R05; LAB-R06
 Jenis/status : Use case diagram / RELASI
